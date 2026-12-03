@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.5.0-Beta2"
+kotlin = "2.5.0"
 kotlinx-coroutines = "1.11.0"
 koin = "4.2.2"
 
